@@ -64,8 +64,9 @@
     .care-card { position: relative; min-width: 0; min-height: 190px; padding: 1.65rem; overflow: hidden; border: 1px solid var(--line); border-radius: 22px; background: var(--paper); box-shadow: 0 12px 32px rgba(37,48,67,.055); transition: transform .2s ease, box-shadow .2s ease; }
     .care-card:hover { transform: translateY(-4px); box-shadow: 0 20px 42px rgba(37,48,67,.1); }
     .care-card::after { position: absolute; right: -2.5rem; bottom: -4rem; width: 9rem; aspect-ratio: 1; border: 1px solid rgba(24,59,98,.08); border-radius: 50%; box-shadow: 0 0 0 15px rgba(24,59,98,.025), 0 0 0 30px rgba(24,59,98,.02); content: ""; pointer-events: none; }
-    .care-card:nth-child(2) { background: linear-gradient(145deg,#fff 60%,#f7e8ef); }
-    .care-card:nth-child(3) { background: linear-gradient(145deg,#fff 60%,#eaf1f8); }
+    .care-card:nth-child(1) { border-radius: 34px 12px 34px 12px; background: linear-gradient(145deg,#fff 58%,#fce4ee); }
+    .care-card:nth-child(2) { border-radius: 12px 34px 12px 34px; background: linear-gradient(145deg,#fff 58%,#f4e3f0); }
+    .care-card:nth-child(3) { border-radius: 34px 12px 34px 12px; background: linear-gradient(145deg,#fff 58%,#e5f0f7); }
     .care-card h3 { margin: 0 0 .45rem; color: var(--navy); font-size: 1.3rem; line-height: 1.2; }
     .care-card p { margin: 0; color: var(--muted); }
     .card-icon { display: grid; width: 3rem; aspect-ratio: 1; margin-bottom: 1rem; place-items: center; border-radius: 16px; background: var(--pink-light); color: #a84478; }
@@ -89,6 +90,25 @@
     .faq-item summary::after { position: absolute; top: 50%; right: 1.15rem; display: grid; width: 1.6rem; aspect-ratio: 1; place-items: center; border-radius: 50%; background: var(--pink-light); color: var(--navy); content: "+"; transform: translateY(-50%); }
     .faq-item[open] summary::after { content: "−"; }
     .faq-item p { margin: 0; padding: 0 1.2rem 1.2rem; color: var(--muted); }
+    .signals { position: relative; padding: clamp(3.5rem, 8vw, 6.5rem) 0; overflow: hidden; background: #f4d9e5; }
+    .signals::before, .signals::after { position: absolute; width: clamp(12rem, 26vw, 24rem); aspect-ratio: 1; border-radius: 50%; content: ""; pointer-events: none; }
+    .signals::before { top: -46%; left: -7%; background: rgba(219,116,167,.24); }
+    .signals::after { right: -8%; bottom: -55%; background: rgba(24,59,98,.08); }
+    .signals-inner { position: relative; z-index: 1; display: grid; grid-template-columns: .78fr 1.22fr; align-items: center; gap: clamp(2rem, 7vw, 6rem); }
+    .signals-heading { position: relative; }
+    .signals-heading::before { position: absolute; top: -4.4rem; left: -.8rem; color: rgba(219,116,167,.38); content: "3"; font-size: clamp(9rem, 20vw, 17rem); font-weight: 900; letter-spacing: -.1em; line-height: 1; pointer-events: none; }
+    .signals-heading > * { position: relative; }
+    .signals-heading .section-label { display: inline-block; padding: .45rem .85rem; border-radius: 999px; background: var(--pink); color: #fff; letter-spacing: .1em; }
+    .signals-heading h2 { max-width: 440px; font-size: clamp(2.5rem, 5vw, 4.5rem); }
+    .signals-heading p:last-child { max-width: 390px; color: #4d5d70; }
+    .signal-list { display: grid; gap: .9rem; }
+    .signal { display: grid; grid-template-columns: 3.25rem 1fr; align-items: center; gap: 1rem; padding: 1rem 1.25rem 1rem 1rem; border: 1px solid rgba(255,255,255,.75); border-radius: 999px 24px 24px 999px; background: rgba(255,255,255,.76); box-shadow: 0 10px 28px rgba(79,44,66,.06); }
+    .signal:nth-child(2) { margin-left: 2.4rem; border-radius: 24px 999px 999px 24px; }
+    .signal:nth-child(3) { margin-left: .8rem; }
+    .signal-mark { display: grid; width: 3.25rem; aspect-ratio: 1; place-items: center; border-radius: 50%; background: var(--navy); color: #fff; font-size: 1.25rem; font-weight: 900; }
+    .signal h3 { margin: 0 0 .15rem; color: var(--navy); font-size: 1.08rem; }
+    .signal p { margin: 0; color: var(--muted); font-size: .93rem; }
+    .signal-note { margin: .65rem 0 0 4.25rem; color: #4d5d70; font-size: .9rem; }
     .reminder { position: relative; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1.25rem; margin-bottom: clamp(3.5rem, 7vw, 5.5rem); padding: clamp(1.25rem, 3vw, 2rem); overflow: hidden; border: 1px solid #ead2df; border-radius: 24px; background: radial-gradient(circle at 96% 10%, rgba(219,116,167,.17), transparent 28%), #f5e8ef; box-shadow: 0 12px 32px rgba(37,48,67,.06); }
     .reminder-icon { display: grid; width: 3.2rem; aspect-ratio: 1; place-items: center; border-radius: 50%; background: #fff; color: #a84478; font-size: 1.35rem; font-weight: 900; }
     .reminder-icon svg { width: 1.5rem; height: 1.5rem; }
@@ -108,6 +128,8 @@
       .learn-inner { grid-template-columns: 1fr; }
       .learn-art { min-height: 200px; }
       .faq-list { grid-template-columns: 1fr; }
+      .signals-inner { grid-template-columns: 1fr; gap: 2rem; }
+      .signals-heading::before { top: -3rem; }
     }
     @media (max-width: 620px) {
       .wrap { width: min(calc(100% - 1.35rem), var(--page)); }
@@ -131,6 +153,10 @@
       .care { grid-template-columns: 1fr; gap: .8rem; }
       .care-card:last-child { grid-column: auto; }
       .care-card { padding: 1.3rem; }
+      .signal:nth-child(n) { margin-left: 0; }
+      .signal { grid-template-columns: 2.7rem 1fr; gap: .75rem; padding: .85rem; border-radius: 22px !important; }
+      .signal-mark { width: 2.7rem; }
+      .signal-note { margin-left: .2rem; }
       .fact-list { grid-template-columns: 1fr; }
       .reminder { grid-template-columns: auto 1fr; gap: .85rem; border-radius: 18px; }
       .reminder-icon { width: 2.6rem; }
@@ -173,6 +199,17 @@
       <article class="care-card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.4-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.6-8 11-8 11Z"/><path d="M12 8v6M9 11h6"/></svg></span><h3>Observa los cambios</h3><p>Un bulto nuevo, cambios en la piel o el pezón y una alteración persistente merecen valoración. Muchos cambios tienen otras causas, pero conviene consultarlos.</p></article>
       <article class="care-card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v15H4zM8 3v4M16 3v4M4 10h16"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Pregunta por tus controles</h3><p>La recomendación de exámenes depende de factores como la edad, los antecedentes familiares y la historia de salud. Pide orientación individualizada.</p></article>
       <article class="care-card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M8 10.5h5M10.5 8v5"/></svg></span><h3>Infórmate sobre la mamografía</h3><p>Es una radiografía de las mamas que puede detectar cambios antes de que sean palpables. El personal de salud puede explicarte cuándo realizarla.</p></article>
+    </section>
+    <section class="signals" aria-labelledby="signals-title">
+      <div class="signals-inner wrap">
+        <div class="signals-heading"><p class="section-label">Aunque no duela</p><h2 id="signals-title">3 cosas que no debes ignorar.</h2><p>Los cambios en las mamas no siempre se sienten igual. Prestarles atención y pedir orientación puede ayudarte a saber qué hacer.</p></div>
+        <div class="signal-list">
+          <article class="signal"><span class="signal-mark" aria-hidden="true">01</span><div><h3>Un bulto o engrosamiento</h3><p>Puede aparecer en la mama o la axila. Muchos bultos no son cáncer, pero conviene evaluarlos.</p></div></article>
+          <article class="signal"><span class="signal-mark" aria-hidden="true">02</span><div><h3>Cambios en piel o pezón</h3><p>Hundimiento, enrojecimiento, cambio de posición del pezón o secreción inusual merecen consulta.</p></div></article>
+          <article class="signal"><span class="signal-mark" aria-hidden="true">03</span><div><h3>Una molestia que persiste</h3><p>Dolor constante o un cambio que no desaparece también puede ser motivo para buscar orientación.</p></div></article>
+          <p class="signal-note">Si notas algo nuevo, pide una evaluación aunque no tengas dolor. Solo un profesional puede valorar la causa.</p>
+        </div>
+      </div>
     </section>
     <section class="learn" id="informacion" aria-labelledby="learn-title">
       <div class="learn-inner wrap">
