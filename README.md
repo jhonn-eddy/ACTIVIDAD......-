@@ -1,12 +1,12 @@
-# Cuidado y prevención del cáncer de mama
+# Es mejor saber a tiempo
 
-Sitio estático informativo con ocho enlaces a ubicaciones de Google Maps.
+Sitio estÃ¡tico informativo sobre el cuidado y la prevenciÃ³n del cÃ¡ncer de mama, adaptable a escritorio, tabletas y celulares.
 
 ## Archivos
 
-- `index.html`: página principal, adaptable a escritorio y móvil.
-- `ubicaciones.html`: directorio de ubicaciones.
-- `keyvisual rgb.png`: ilustración utilizada como fondo.
+- `index.html`: pÃ¡gina principal y guÃ­a de cuidado.
+- `ubicaciones.html`: directorio de centros con enlaces a Google Maps.
+- `keyvisual-mujer.png`: ilustraciÃ³n principal extraÃ­da del documento proporcionado.
 
-Abre `index.html` en un navegador para ver el sitio localmente.
+Abre `index.html` en un navegador para recorrer el sitio.
 
