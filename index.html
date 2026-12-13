@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183b62">
   <meta name="description" content="Información clara sobre cáncer de mama, mamografía, cambios que conviene consultar y centros de atención.">
-  <title>Es mejor saber a tiempo | Cuidado y prevención</title>
+  <title>Haz de tu prevención una prioridad | Cáncer de mama</title>
   <style>
     :root {
       color-scheme: light;
@@ -77,6 +77,9 @@
     .learn-art::before, .learn-art::after { position: absolute; width: 12rem; aspect-ratio: 1; border: 1px solid rgba(24,59,98,.13); border-radius: 50%; content: ""; }
     .learn-art::after { width: 16rem; }
     .learn-art svg { position: relative; z-index: 1; width: 5rem; height: 5rem; color: var(--navy); }
+    .learn-art.has-photo { min-height: 340px; border: 8px solid #fff; border-radius: 48% 48% 28px 28px; background: #f7dce8; box-shadow: 0 18px 45px rgba(24,59,98,.13); }
+    .learn-art.has-photo::before, .learn-art.has-photo::after { display: none; }
+    .learn-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 46%; }
     .learn-copy p { color: var(--muted); }
     .fact-list { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin: 1.2rem 0 0; padding: 0; list-style: none; }
     .fact-list li { padding: .8rem .9rem; border-left: 3px solid var(--pink); border-radius: 0 12px 12px 0; background: rgba(255,255,255,.75); color: var(--navy); font-size: .92rem; font-weight: 650; }
@@ -174,7 +177,7 @@
 <body>
   <header class="topbar">
     <nav class="nav wrap" aria-label="Navegación principal">
-      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5h10v16M14 10h6v11M7 8h4M7 11h4M7 14h4M8 21v-4h3v4M17 14h.01M17 17h.01"/><path d="M9 7v4M7 9h4"/></svg></span><span>Es mejor saber a tiempo</span></a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5h10v16M14 10h6v11M7 8h4M7 11h4M7 14h4M8 21v-4h3v4M17 14h.01M17 17h.01"/><path d="M9 7v4M7 9h4"/></svg></span><span>Haz de tu prevención una prioridad</span></a>
       <div class="nav-links"><a href="#cuidado">Cuidado</a><a href="#informacion">Información</a><a class="nav-cta" href="ubicaciones.html">Centros de atención</a></div>
     </nav>
   </header>
@@ -183,7 +186,7 @@
       <div class="hero-inner wrap">
         <div class="hero-copy">
           <p class="eyebrow">Información sobre cáncer de mama</p>
-          <h1 id="hero-title">Es mejor saber a tiempo.</h1>
+          <h1 id="hero-title">Haz de tu prevención una prioridad.</h1>
           <p>Aprende a reconocer cambios, conoce para qué sirve la mamografía y descubre cuándo buscar orientación profesional.</p>
           <div class="hero-actions"><a class="button" href="#cuidado">Conoce cómo cuidarte</a><a class="button secondary" href="ubicaciones.html">Encontrar atención</a></div>
         </div>
@@ -213,7 +216,7 @@
     </section>
     <section class="learn" id="informacion" aria-labelledby="learn-title">
       <div class="learn-inner wrap">
-        <div class="learn-art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="22"/><path d="M32 20v24M20 32h24"/><path d="M47 17 52 12M17 47l-5 5"/></svg></div>
+        <div class="learn-art has-photo"><img src="prevencion-mama.jpg" alt="Persona con las manos sobre el pecho, símbolo de autocuidado y prevención del cáncer de mama" loading="lazy"></div>
         <div class="learn-copy"><p class="section-label">Lo esencial, explicado fácil</p><h2 id="learn-title">¿Qué debes saber?</h2>
           <p>El cáncer de mama ocurre cuando algunas células de la mama crecen de forma anormal. Puede afectar a mujeres y, con menor frecuencia, a hombres. Un diagnóstico solo puede confirmarse con evaluación médica y estudios.</p>
           <ul class="fact-list"><li>La mamografía ayuda a detectar cambios en la mama.</li><li>Un resultado anormal necesita seguimiento; no confirma por sí solo cáncer.</li><li>Un cambio nuevo o persistente debe ser valorado.</li><li>La edad y los antecedentes influyen en las recomendaciones de control.</li></ul>
