@@ -29,7 +29,8 @@
     .topbar { position: relative; z-index: 2; background: var(--cream); }
     .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; }
     .brand { display: inline-flex; align-items: center; gap: .7rem; color: var(--navy); font-weight: 850; letter-spacing: -.02em; text-decoration: none; }
-    .brand-mark { display: grid; width: 2.5rem; aspect-ratio: 1; place-items: center; border-radius: 50%; background: var(--pink-light); color: var(--navy); font-size: 1.25rem; }
+    .brand-mark { display: grid; width: 2.5rem; aspect-ratio: 1; place-items: center; border-radius: 50%; background: var(--pink-light); color: var(--navy); }
+    .brand-mark svg { width: 1.3rem; height: 1.3rem; }
     .nav-links { display: flex; align-items: center; gap: clamp(.8rem, 2.5vw, 2rem); }
     .nav-links a { color: var(--navy); font-size: .93rem; font-weight: 700; text-decoration: none; }
     .nav-links a:hover { color: #a84478; }
@@ -39,7 +40,7 @@
     .hero::before { position: absolute; inset: 0; background: radial-gradient(ellipse at 73% 50%, rgba(219,116,167,.18), transparent 38%), linear-gradient(120deg, transparent 55%, rgba(255,255,255,.035)); content: ""; pointer-events: none; }
     .hero-inner { position: relative; display: grid; min-height: 580px; grid-template-columns: 1.04fr .96fr; align-items: center; gap: 2.25rem; padding-block: clamp(3rem, 7vw, 5.5rem); }
     .hero-copy { min-width: 0; max-width: 600px; padding-block: 1rem; }
-    .eyebrow { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1.1rem; color: #ffd8e8; font-size: .78rem; font-weight: 850; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1.1rem; color: #ffd8e8; font-size: .78rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
     .eyebrow::before { width: 1.65rem; height: 2px; background: var(--pink); content: ""; }
     h1, h2, h3, p { overflow-wrap: anywhere; }
     h1 { max-width: 590px; margin: 0; font-size: clamp(2.8rem, 6vw, 5.25rem); font-weight: 750; letter-spacing: -.055em; line-height: .99; }
@@ -54,14 +55,14 @@
     .hero-art img { display: block; width: min(100%, 430px); max-height: 530px; object-fit: contain; object-position: center bottom; }
     .hero-note { position: absolute; right: -1rem; bottom: 3rem; display: flex; max-width: 190px; align-items: center; gap: .7rem; padding: .85rem 1rem; border: 1px solid rgba(255,255,255,.2); border-radius: 16px; background: rgba(255,255,255,.96); box-shadow: 0 10px 32px rgba(0,0,0,.18); color: var(--navy); font-size: .87rem; font-weight: 750; }
     .hero-note span { display: grid; width: 2rem; flex: 0 0 auto; aspect-ratio: 1; place-items: center; border-radius: 50%; background: var(--pink-light); font-size: 1.1rem; }
+    .hospital-note-icon svg { width: 1.2rem; height: 1.2rem; }
     .intro { padding-block: clamp(3.4rem, 7vw, 5.5rem) 2.5rem; text-align: center; }
     .section-label { margin: 0 0 .55rem; color: #a84478; font-size: .77rem; font-weight: 850; letter-spacing: .15em; text-transform: uppercase; }
     h2 { margin: 0; color: var(--navy); font-size: clamp(2rem, 4vw, 3rem); font-weight: 750; letter-spacing: -.04em; line-height: 1.1; }
     .intro > p:last-child { max-width: 680px; margin: 1rem auto 0; color: var(--muted); font-size: 1.05rem; }
     .care { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; padding-bottom: clamp(3rem, 6vw, 4.5rem); }
     .care-card { min-width: 0; padding: 1.65rem; border: 1px solid var(--line); border-radius: 22px; background: var(--paper); box-shadow: 0 12px 32px rgba(37,48,67,.055); }
-    .card-index { display: grid; width: 2.8rem; aspect-ratio: 1; place-items: center; border-radius: 50%; background: var(--pink-light); color: var(--navy); font-weight: 900; }
-    .care-card h3 { margin: 1rem 0 .45rem; color: var(--navy); font-size: 1.3rem; line-height: 1.2; }
+    .care-card h3 { margin: 0 0 .45rem; color: var(--navy); font-size: 1.3rem; line-height: 1.2; }
     .care-card p { margin: 0; color: var(--muted); }
     .reminder { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1.25rem; margin-bottom: clamp(3.5rem, 7vw, 5.5rem); padding: clamp(1.25rem, 3vw, 2rem); border-radius: 24px; background: #f2e4ec; }
     .reminder-icon { display: grid; width: 3.2rem; aspect-ratio: 1; place-items: center; border-radius: 50%; background: #fff; color: #a84478; font-size: 1.35rem; font-weight: 900; }
@@ -117,20 +118,20 @@
 <body>
   <header class="topbar">
     <nav class="nav wrap" aria-label="NavegaciÃ³n principal">
-      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">âœ³</span><span>Es mejor saber a tiempo</span></a>
-      <div class="nav-links"><a href="#cuidado">Cuidado</a><a href="#importante">InformaciÃ³n</a><a class="nav-cta" href="ubicaciones.html">Centros de atenciÃ³n <span aria-hidden="true">â†—</span></a></div>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5h10v16M14 10h6v11M7 8h4M7 11h4M7 14h4M8 21v-4h3v4M17 14h.01M17 17h.01"/><path d="M9 7v4M7 9h4"/></svg></span><span>Es mejor saber a tiempo</span></a>
+      <div class="nav-links"><a href="#cuidado">Cuidado</a><a href="#importante">InformaciÃ³n</a><a class="nav-cta" href="ubicaciones.html">Centros de atenciÃ³n</a></div>
     </nav>
   </header>
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-inner wrap">
         <div class="hero-copy">
-          <p class="eyebrow">Cuidado Â· prevenciÃ³n Â· detecciÃ³n temprana</p>
+          <p class="eyebrow">Cuidado, prevenciÃ³n y detecciÃ³n temprana</p>
           <h1 id="hero-title">Es mejor saber a tiempo.</h1>
           <p>Conocer tu cuerpo y conversar con un profesional de salud puede ayudarte a tomar decisiones informadas sobre tu bienestar.</p>
-          <div class="hero-actions"><a class="button" href="#cuidado">Conoce cÃ³mo cuidarte <span aria-hidden="true">â†“</span></a><a class="button secondary" href="ubicaciones.html">Encontrar atenciÃ³n <span aria-hidden="true">â†—</span></a></div>
+          <div class="hero-actions"><a class="button" href="#cuidado">Conoce cÃ³mo cuidarte</a><a class="button secondary" href="ubicaciones.html">Encontrar atenciÃ³n</a></div>
         </div>
-        <div class="hero-art"><img src="keyvisual-mujer.png" alt="IlustraciÃ³n de una mujer realizando un gesto de autocuidado" fetchpriority="high"><div class="hero-note"><span aria-hidden="true">â™¡</span> Tu salud merece atenciÃ³n</div></div>
+        <div class="hero-art"><img src="keyvisual-mujer.png" alt="IlustraciÃ³n de una mujer realizando un gesto de autocuidado" fetchpriority="high"><div class="hero-note"><span class="hospital-note-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5h10v16M14 10h6v11M7 8h4M7 11h4M7 14h4M8 21v-4h3v4M17 14h.01M17 17h.01"/><path d="M9 7v4M7 9h4"/></svg></span> Tu salud merece atenciÃ³n</div></div>
       </div>
     </section>
     <section class="intro wrap" id="cuidado" aria-labelledby="care-title">
@@ -139,14 +140,14 @@
       <p>La detecciÃ³n y los controles adecuados dependen de cada persona. Un equipo de salud puede orientarte segÃºn tu edad, antecedentes y necesidades.</p>
     </section>
     <section class="care wrap" aria-label="Acciones de cuidado">
-      <article class="care-card"><span class="card-index" aria-hidden="true">01</span><h3>Observa los cambios</h3><p>FamiliarÃ­zate con la apariencia y sensaciÃ³n habitual de tus mamas. Si notas un cambio nuevo, consulta con un profesional de salud.</p></article>
-      <article class="care-card"><span class="card-index" aria-hidden="true">02</span><h3>Pregunta por tus controles</h3><p>Conversa con un profesional sobre quÃ© controles se recomiendan en tu caso. La orientaciÃ³n puede variar segÃºn tus antecedentes y situaciÃ³n personal.</p></article>
-      <article class="care-card"><span class="card-index" aria-hidden="true">03</span><h3>InfÃ³rmate sobre la mamografÃ­a</h3><p>Pregunta al equipo de salud cuÃ¡ndo podrÃ­a convenirte realizar este estudio y quÃ© opciones de atenciÃ³n estÃ¡n disponibles.</p></article>
+      <article class="care-card"><h3>Observa los cambios</h3><p>FamiliarÃ­zate con la apariencia y sensaciÃ³n habitual de tus mamas. Si notas un cambio nuevo, consulta con un profesional de salud.</p></article>
+      <article class="care-card"><h3>Pregunta por tus controles</h3><p>Conversa con un profesional sobre quÃ© controles se recomiendan en tu caso. La orientaciÃ³n puede variar segÃºn tus antecedentes y situaciÃ³n personal.</p></article>
+      <article class="care-card"><h3>InfÃ³rmate sobre la mamografÃ­a</h3><p>Pregunta al equipo de salud cuÃ¡ndo podrÃ­a convenirte realizar este estudio y quÃ© opciones de atenciÃ³n estÃ¡n disponibles.</p></article>
     </section>
     <aside class="reminder wrap" id="importante">
       <span class="reminder-icon" aria-hidden="true">i</span>
       <div><h2>Si algo te preocupa, busca orientaciÃ³n.</h2><p>Esta pÃ¡gina ofrece informaciÃ³n general y no sustituye la evaluaciÃ³n ni las recomendaciones de un profesional de salud.</p></div>
-      <a class="button" href="ubicaciones.html">Ver centros <span aria-hidden="true">â†’</span></a>
+      <a class="button" href="ubicaciones.html">Ver centros</a>
     </aside>
   </main>
   <footer><div class="footer-inner wrap"><p>InformaciÃ³n educativa para promover el cuidado de la salud.</p><p>Fuente: <a href="https://www.who.int/news-room/fact-sheets/detail/breast-cancer" target="_blank" rel="noopener noreferrer">OrganizaciÃ³n Mundial de la Salud</a>.</p></div></footer>
