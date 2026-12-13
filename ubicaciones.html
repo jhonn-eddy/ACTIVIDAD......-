@@ -10,7 +10,7 @@
     :root{color-scheme:light;--navy:#183b62;--navy-deep:#102b49;--pink:#db74a7;--pink-light:#f6dce8;--cream:#fff9f8;--ink:#29384b;--muted:#657184;--line:#eadfe4;--page:1080px}
     *,*::before,*::after{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{margin:0;min-width:0;overflow-x:clip;background:var(--cream);color:var(--ink);font:1rem/1.6 "Segoe UI",Tahoma,sans-serif}
+    body{margin:0;min-width:0;overflow-x:clip;background:radial-gradient(ellipse at 92% 72%,rgba(246,220,232,.36),transparent 25%),var(--cream);color:var(--ink);font:1rem/1.6 "Segoe UI",Tahoma,sans-serif}
     a{color:inherit}
     a:focus-visible{outline:3px solid #397bbb;outline-offset:4px}
     .wrap{width:min(calc(100% - 2.5rem),var(--page));margin-inline:auto}
@@ -21,7 +21,8 @@
     .brand-mark svg{width:1.3rem;height:1.3rem}
     .back{display:inline-flex;min-height:44px;align-items:center;color:var(--navy);font-weight:750;text-decoration:none}
     .back:hover{text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:4px}
-    .hero{position:relative;overflow:hidden;background:var(--navy);color:#fff}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(125deg,var(--navy-deep),var(--navy) 62%,#244c73);color:#fff}
+    .hero::before{position:absolute;inset:0;background:radial-gradient(circle at 18% 12%,rgba(255,255,255,.08) 1px,transparent 1.5px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent,#000 60%);content:""}
     .hero::after{position:absolute;right:-8rem;bottom:-16rem;width:32rem;aspect-ratio:1;border:1px solid rgba(255,255,255,.15);border-radius:50%;box-shadow:0 0 0 42px rgba(255,255,255,.035),0 0 0 84px rgba(255,255,255,.025);content:""}
     .hero-inner{position:relative;z-index:1;padding-block:clamp(3rem,7vw,5rem)}
     .eyebrow{margin:0 0 .75rem;color:#ffd8e8;font-size:.77rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
@@ -32,14 +33,15 @@
     .list-heading h2{margin:0;color:var(--navy);font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-.03em}
     .list-heading p{margin:0;color:var(--muted);font-size:.92rem}
     .locations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-    .location{display:flex;min-width:0;min-height:112px;align-items:center;gap:1rem;padding:1.2rem;border:1px solid var(--line);border-radius:20px;background:#fff;color:var(--navy);box-shadow:0 10px 30px rgba(37,48,67,.055);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
-    .location:hover{transform:translateY(-3px);border-color:#edc0d5;box-shadow:0 16px 38px rgba(37,48,67,.1)}
-    .pin{display:grid;width:3rem;flex:0 0 auto;aspect-ratio:1;place-items:center;border-radius:15px;background:var(--pink-light);color:var(--navy)}
+    .location{position:relative;display:flex;min-width:0;min-height:128px;align-items:center;gap:1rem;padding:1.25rem;border:1px solid var(--line);border-left:4px solid var(--pink);border-radius:20px;background:linear-gradient(120deg,#fff 60%,#fcf0f6);color:var(--navy);box-shadow:0 10px 30px rgba(37,48,67,.055);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+    .location::after{position:absolute;right:1.2rem;bottom:-2.4rem;width:6rem;aspect-ratio:1;border:1px solid rgba(24,59,98,.07);border-radius:50%;box-shadow:0 0 0 12px rgba(24,59,98,.018);content:"";pointer-events:none}
+    .location:hover{transform:translateY(-4px);border-color:#edc0d5;box-shadow:0 18px 42px rgba(37,48,67,.12)}
+    .pin{display:grid;width:3.15rem;flex:0 0 auto;aspect-ratio:1;place-items:center;border:1px solid rgba(255,255,255,.85);border-radius:17px;background:var(--pink-light);color:var(--navy);box-shadow:0 5px 12px rgba(24,59,98,.08)}
     .pin svg{width:1.65rem;height:1.65rem}
-    .location h3{min-width:0;margin:0;font-size:1.1rem;line-height:1.3;overflow-wrap:anywhere}
+    .location h3{position:relative;z-index:1;min-width:0;margin:0;font-size:1.12rem;line-height:1.3;overflow-wrap:anywhere}
     footer{padding:1.5rem 0;background:var(--navy-deep);color:#dce7f4}
     footer p{margin:0;font-size:.88rem}
-    @media(max-width:650px){.wrap{width:min(calc(100% - 1.35rem),var(--page))}.nav{min-height:66px}.brand{gap:.45rem;font-size:.91rem}.brand-mark{width:2.1rem}.hero-inner{padding-block:3rem}.hero p:last-child{font-size:1rem}.list-heading{align-items:start;flex-direction:column;gap:.25rem}.locations{grid-template-columns:1fr;gap:.75rem}.location{min-height:88px;padding:1rem;border-radius:17px}}
+    @media(max-width:650px){.wrap{width:min(calc(100% - 1.35rem),var(--page))}.nav{min-height:66px}.brand{gap:.45rem;font-size:.91rem}.brand-mark{width:2.1rem}.hero-inner{padding-block:3rem}.list-heading{align-items:start;flex-direction:column;gap:.25rem}.locations{grid-template-columns:1fr;gap:.75rem}.location{min-height:100px;padding:1rem;border-radius:17px}}
     @media(max-width:360px){.location{gap:.75rem;padding:.85rem}.pin{width:2.65rem}.location h3{font-size:1rem}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
   </style>
@@ -47,9 +49,9 @@
 <body>
   <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="icon-hospital" viewBox="0 0 24 24"><path d="M4 21V5h10v16M14 10h6v11M7 8h4M7 11h4M7 14h4M8 21v-4h3v4M17 14h.01M17 17h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 7v4M7 9h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg>
   <header class="topbar"><nav class="nav wrap" aria-label="Navegación principal"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-hospital"/></svg></span><span>Es mejor saber a tiempo</span></a><a class="back" href="index.html">Volver al inicio</a></nav></header>
-  <section class="hero" aria-labelledby="page-title"><div class="hero-inner wrap"><p class="eyebrow">Atención médica</p><h1 id="page-title">Centros médicos</h1><p>Selecciona el nombre del centro para abrir su ubicación en Google Maps.</p></div></section>
+  <section class="hero" aria-labelledby="page-title"><div class="hero-inner wrap"><p class="eyebrow">Atención médica</p><h1 id="page-title">Centros médicos</h1></div></section>
   <main class="wrap">
-    <div class="list-heading"><h2>Ubicaciones</h2><p>Enlaces directos a Google Maps.</p></div>
+    <div class="list-heading"><h2>Hospitales y centros de atención</h2></div>
     <nav class="locations" aria-label="Centros médicos en Google Maps">
       <a class="location" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x93e37406c023b2d1:0x228443aa93e393b4?entry=gemini&amp;utm_source=gemini&amp;utm_campaign=gem-default" target="_blank" rel="noopener noreferrer"><span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-hospital"/></svg></span><h3>Hospital Viedma</h3></a>
       <a class="location" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x93e373f068dc4659:0x1e350f9ff6925de9?entry=gemini&amp;utm_source=gemini&amp;utm_campaign=gem-default" target="_blank" rel="noopener noreferrer"><span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-hospital"/></svg></span><h3>Hospital Cochabamba</h3></a>
